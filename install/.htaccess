@@ -1,0 +1,4 @@
+# The SQL files must never be downloadable. create_admin.php has its own key check.
+<FilesMatch "\.sql$">
+    Require all denied
+</FilesMatch>

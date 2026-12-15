@@ -1,0 +1,22 @@
+[14-Dec-2026 14:58:54 Asia/Kolkata] [2026-12-14T14:58:54+05:30] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.store_listings' doesn't exist in E:\Localhost\bookstore-v3\bookstore\app\lib\db.php:34
+#0 E:\Localhost\bookstore-v3\bookstore\app\lib\db.php(34): PDO->prepare()
+#1 E:\Localhost\bookstore-v3\bookstore\app\lib\db.php(54): q()
+#2 E:\Localhost\bookstore-v3\bookstore\public\index.php(6): q_all()
+#3 {main}
+[14-Dec-2026 14:58:54 Asia/Kolkata] page view log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.page_views' doesn't exist
+[14-Dec-2026 14:59:11 Asia/Kolkata] access log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.access_logs' doesn't exist
+[14-Dec-2026 14:59:40 Asia/Kolkata] access log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.access_logs' doesn't exist
+[14-Dec-2026 14:59:44 Asia/Kolkata] access log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.access_logs' doesn't exist
+[14-Dec-2026 15:00:00 Asia/Kolkata] access log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.access_logs' doesn't exist
+[14-Dec-2026 15:00:06 Asia/Kolkata] [2026-12-14T15:00:06+05:30] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.store_listings' doesn't exist in E:\Localhost\bookstore-v3\bookstore\app\lib\db.php:34
+#0 E:\Localhost\bookstore-v3\bookstore\app\lib\db.php(34): PDO->prepare()
+#1 E:\Localhost\bookstore-v3\bookstore\app\lib\db.php(54): q()
+#2 E:\Localhost\bookstore-v3\bookstore\public\index.php(6): q_all()
+#3 {main}
+[14-Dec-2026 15:00:06 Asia/Kolkata] page view log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.page_views' doesn't exist
+[14-Dec-2026 15:00:13 Asia/Kolkata] [2026-12-14T15:00:13+05:30] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.store_listings' doesn't exist in E:\Localhost\bookstore-v3\bookstore\app\lib\db.php:34
+#0 E:\Localhost\bookstore-v3\bookstore\app\lib\db.php(34): PDO->prepare()
+#1 E:\Localhost\bookstore-v3\bookstore\app\lib\db.php(54): q()
+#2 E:\Localhost\bookstore-v3\bookstore\public\index.php(6): q_all()
+#3 {main}
+[14-Dec-2026 15:00:13 Asia/Kolkata] page view log failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'online_store.page_views' doesn't exist

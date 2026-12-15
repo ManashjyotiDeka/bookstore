@@ -1,0 +1,35 @@
+# ------------------------------------------------------------------
+#  BookBazaar v2 — Apache hardening (works on InfinityFree / cPanel)
+# ------------------------------------------------------------------
+Options -Indexes
+ServerSignature Off
+DirectoryIndex index.php
+
+<IfModule mod_headers.c>
+    Header always unset X-Powered-By
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Never serve dotfiles, SQL dumps, logs, backups or config samples.
+<FilesMatch "(^\.|\.(sql|log|ini|bak|old|orig|swp|dist|md|lock|zip|tar|gz)$|~$)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Block direct web access to the application code & storage.
+    RewriteRule ^app(/|$) - [F,L]
+    # Block execution of anything inside uploads.
+    RewriteRule ^uploads/.*\.(php\d?|phtml|phar|pl|py|cgi|sh|shtml|htaccess)$ - [F,L,NC]
+</IfModule>
+
+# Long cache for static assets (they are versioned with ?v=)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 30 days"
+    ExpiresByType application/javascript "access plus 30 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType image/webp "access plus 90 days"
+    ExpiresByType image/jpeg "access plus 90 days"
+    ExpiresByType image/png "access plus 90 days"
+</IfModule>
