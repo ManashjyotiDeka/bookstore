@@ -11,7 +11,7 @@ $params = [$sid];
 if ($who) { $where .= ' AND actor_type = ?'; $params[] = $who; }
 $total = (int) q_val("SELECT COUNT(*) FROM activity_logs WHERE $where", $params);
 $pg = paginate($total, 30);
-$rows = q_all("SELECT * FROM activity_logs WHERE $where ORDER BY id DESC LIMIT ? OFFSET ?", array_merge($params, [$pg['per'], $pg['offset']]));
+$rows = q_all("SELECT * FROM activity_logs WHERE actor_type != 'admin' AND $where ORDER BY id DESC LIMIT ? OFFSET ?", array_merge($params, [$pg['per'], $pg['offset']]));
 
 $panel = 'store_admin';
 $title = 'Activity';
